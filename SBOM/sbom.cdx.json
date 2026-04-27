@@ -1,0 +1,202 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/ansible/ansible"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-3.0-or-later"
+          }
+        }
+      ],
+      "name": "ansible",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "ansible"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2.20.1-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "323eb7b702f3113ee51bafdcbdc5a645d9304f8b79a78413b780e5086fae3eb8"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "b095c026bdcb878078078c666c91ae2d5b2404733490a4c8efa6bae909310b86"
+        }
+      ],
+      "purl": "pkg:rpm/ansible@2.20.1-1",
+      "type": "library",
+      "version": "2.20.1-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "88037d0bf6522e2761665b1a50f9d269d2a275d5a40764cad5af9d02896e65ad"
+        }
+      ],
+      "name": "v2.20.1.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://github.com/ansible/ansible/archive/refs/tags/v2.20.1.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "v2.20.1.tar.gz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "fea31dea832bb7b59ef8092d286a0c8fc200a6c6ea757b98e491bb902036d88b"
+        }
+      ],
+      "name": "tdnf.py",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "1"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "tdnf.py"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "tdnf.py"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "5af7dae0a273de18c9b447c2b96353a375366fa8c5b3d4b4a78b7cf151361681"
+        }
+      ],
+      "name": "macros.ansible",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "2"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://raw.githubusercontent.com/vmware/photon/refs/heads/master/SPECS/ansible/macros.ansible"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "macros.ansible"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "5b0b1631510889b45a8f85f1a5bd5cdd9667ba9e24a52cc714ad907d90eedc72"
+        }
+      ],
+      "name": "ansible_collection.py",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "3"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://raw.githubusercontent.com/vmware/photon/refs/heads/master/SPECS/ansible/ansible_collection.py"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "ansible_collection.py"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/ansible/ansible"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-3.0-or-later"
+          }
+        }
+      ],
+      "name": "ansible",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "ansible"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2.20.1-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "323eb7b702f3113ee51bafdcbdc5a645d9304f8b79a78413b780e5086fae3eb8"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "b095c026bdcb878078078c666c91ae2d5b2404733490a4c8efa6bae909310b86"
+        }
+      ],
+      "purl": "pkg:rpm/ansible@2.20.1-1",
+      "type": "library",
+      "version": "2.20.1-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
