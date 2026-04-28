@@ -1,5 +1,5 @@
 Name:           ansible
-Version:        2.20.1
+Version:        2.20.5
 Release:        1%{?dist}
 Summary:        A utility for automation of deployment and configuration management
 Summary(ru):    Утилита для автоматизации развертывания и управления конфигурациями
@@ -85,5 +85,10 @@ touch -r %{SOURCE3} %{buildroot}%{_rpmconfigdir}/%{name}_collection.py
 %{_rpmconfigdir}/%{name}_collection.py
 
 %changelog
+* Tue Apr 28 2026 NiceOS Team <support@niceos.ru> - 2.20.5-1
+- EN: - Update ansible to 2.20.5
+- RU: - Обновление ansible до версии 2.20.5
+
+
 * Sun Jan 11 2026 NiceOS Team <niceos@ncsgp.ru> - 2.20.1-1
 - Initial build for NiceOS (Первая сборка для НАЙС.ОС)
