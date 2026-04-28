@@ -13,7 +13,7 @@ Distribution:   NiceOS.Core
 BugURL:         https://bugs.niceos.ru/
 VCS:            https://specs.niceos.ru/rmps/%{name}
 
-Source0:        https://github.com/ansible/ansible/archive/refs/tags/v%{version}.tar.gz
+Source0:        https://github.com/ansible/ansible/archive/refs/tags/v%{version}.tar.gz#%{name}-%{version}.tar.gz
 Source1:        tdnf.py
 Source2:        macros.ansible
 Source3:        ansible_collection.py
