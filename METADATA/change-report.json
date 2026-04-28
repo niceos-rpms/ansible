@@ -1,5 +1,11 @@
 {
-  "actions": [],
+  "actions": [
+    "source_added:ansible-2.20.5.tar.gz",
+    "sources_sha256_written",
+    "sources_gost_written",
+    "lock_written",
+    "metadata_written"
+  ],
   "diff": {
     "package": "ansible",
     "package_fields": {
@@ -9,8 +15,8 @@
         "old": null
       },
       "evr": {
-        "changed": false,
-        "new": "2.20.1-1",
+        "changed": true,
+        "new": "2.20.5-1",
         "old": "2.20.1-1"
       },
       "name": {
@@ -24,31 +30,34 @@
         "old": "1"
       },
       "version": {
-        "changed": false,
-        "new": "2.20.1",
+        "changed": true,
+        "new": "2.20.5",
         "old": "2.20.1"
       }
     },
     "sources": {
-      "added": [],
+      "added": [
+        "ansible-2.20.5.tar.gz"
+      ],
       "changed_same_name": [],
       "kind_or_index_changed": [],
       "new_total": 4,
       "old_total": 4,
-      "removed": [],
+      "removed": [
+        "v2.20.1.tar.gz"
+      ],
       "unchanged": [
         "ansible_collection.py",
         "macros.ansible",
-        "tdnf.py",
-        "v2.20.1.tar.gz"
+        "tdnf.py"
       ]
     },
     "spec": {
       "changed_vs_dst": false,
-      "changed_vs_lock": false,
-      "dst_sha256": "323eb7b702f3113ee51bafdcbdc5a645d9304f8b79a78413b780e5086fae3eb8",
+      "changed_vs_lock": true,
+      "dst_sha256": "85f66a1cdb2d0235a84c2b7e6555184057441faa8ef4ac68e7d94c4f082ea688",
       "exists_in_core": true,
-      "new_sha256": "323eb7b702f3113ee51bafdcbdc5a645d9304f8b79a78413b780e5086fae3eb8",
+      "new_sha256": "85f66a1cdb2d0235a84c2b7e6555184057441faa8ef4ac68e7d94c4f082ea688",
       "old_lock_sha256": "323eb7b702f3113ee51bafdcbdc5a645d9304f8b79a78413b780e5086fae3eb8"
     },
     "spec_file": "ansible.spec",
@@ -62,5 +71,5 @@
   },
   "mode": "update",
   "package": "ansible",
-  "run_id": "20260427T175349Z"
+  "run_id": "20260428T142756Z"
 }

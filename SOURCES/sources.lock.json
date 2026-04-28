@@ -6,16 +6,16 @@
   },
   "items": [
     {
-      "dst_name": "v2.20.1.tar.gz",
-      "gost12": "8293757cab9a82b1a87ad2badcaa5df3a196a01aed7a4d125db60808f7f7a37a",
+      "dst_name": "ansible-2.20.5.tar.gz",
+      "gost12": "aaa524a1f9a834de5804186149f32b3b2aef0eecac1e9d2c1ddff56026c0c0f4",
       "index": 0,
       "kind": "Source",
-      "pool_path": "v2.20.1.tar.gz",
-      "remote_url": "https://github.com/ansible/ansible/archive/refs/tags/v2.20.1.tar.gz",
-      "sha256": "88037d0bf6522e2761665b1a50f9d269d2a275d5a40764cad5af9d02896e65ad",
-      "size": 3317191,
-      "token": "https://github.com/ansible/ansible/archive/refs/tags/v2.20.1.tar.gz",
-      "wanted": "v2.20.1.tar.gz"
+      "pool_path": "ansible-2.20.5.tar.gz",
+      "remote_url": "https://github.com/ansible/ansible/archive/refs/tags/v2.20.5.tar.gz#ansible-2.20.5.tar.gz",
+      "sha256": "45fbc904f160c5ae192f72553e8ccada3d2ef90f40ff69d3e9c2fda016b9b745",
+      "size": 3336674,
+      "token": "https://github.com/ansible/ansible/archive/refs/tags/v2.20.5.tar.gz#ansible-2.20.5.tar.gz",
+      "wanted": "ansible-2.20.5.tar.gz"
     },
     {
       "dst_name": "tdnf.py",
@@ -35,10 +35,10 @@
       "index": 2,
       "kind": "Source",
       "pool_path": "macros.ansible",
-      "remote_url": "https://raw.githubusercontent.com/vmware/photon/refs/heads/master/SPECS/ansible/macros.ansible",
+      "remote_url": null,
       "sha256": "5af7dae0a273de18c9b447c2b96353a375366fa8c5b3d4b4a78b7cf151361681",
       "size": 1284,
-      "token": "https://raw.githubusercontent.com/vmware/photon/refs/heads/master/SPECS/ansible/macros.ansible",
+      "token": "macros.ansible",
       "wanted": "macros.ansible"
     },
     {
@@ -47,10 +47,10 @@
       "index": 3,
       "kind": "Source",
       "pool_path": "ansible_collection.py",
-      "remote_url": "https://raw.githubusercontent.com/vmware/photon/refs/heads/master/SPECS/ansible/ansible_collection.py",
+      "remote_url": null,
       "sha256": "5b0b1631510889b45a8f85f1a5bd5cdd9667ba9e24a52cc714ad907d90eedc72",
       "size": 5132,
-      "token": "https://raw.githubusercontent.com/vmware/photon/refs/heads/master/SPECS/ansible/ansible_collection.py",
+      "token": "ansible_collection.py",
       "wanted": "ansible_collection.py"
     }
   ],
@@ -59,10 +59,10 @@
     "dir": "ansible",
     "dir_policy": "spec-basename",
     "epoch": null,
-    "evr": "2.20.1-1",
+    "evr": "2.20.5-1",
     "name": "ansible",
     "release": "1",
-    "version": "2.20.1"
+    "version": "2.20.5"
   },
   "rpmspec_context": {
     "defines": [],
@@ -71,8 +71,8 @@
   },
   "spec": {
     "file": "ansible.spec",
-    "gost12": "7fd1ec2df721bae788cf692dbab831f87a8a30b08b444417e5f6be87f38ffbe2",
-    "preprocessed_sha256": "7cc185faa1a8ce8132fb54556c6e3803ffcd9a28252bcee5dd0060fdd5ed4286",
-    "sha256": "323eb7b702f3113ee51bafdcbdc5a645d9304f8b79a78413b780e5086fae3eb8"
+    "gost12": "b9656d4d7e5736be588361a504d741eecdcb8e0a0fcaaebead606725782bddbc",
+    "preprocessed_sha256": "e132d49e5610741ba5020290936f3c5a40bc16c382276b250984ed23ad14fa4f",
+    "sha256": "85f66a1cdb2d0235a84c2b7e6555184057441faa8ef4ac68e7d94c4f082ea688"
   }
 }
