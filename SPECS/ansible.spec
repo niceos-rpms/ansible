@@ -19,6 +19,9 @@ Source2:        macros.ansible
 Source3:        ansible_collection.py
 
 BuildRequires:  python3-devel
+BuildRequires:  python3-pip
+BuildRequires:  python3-setuptools
+BuildRequires:  python3-wheel
 BuildRequires:  python3-resolvelib
 BuildRequires:  python3-setuptools
 
